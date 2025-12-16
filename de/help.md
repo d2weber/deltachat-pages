@@ -347,7 +347,7 @@ Push-Benachrichtigungen funktionieren mit allen [Chatmail](https://delta.chat/ch
 
 - Android-Geräten, durch die Integration des Google-FCM-Push-Dienstes,
 auch auf Geräten, die [microG](https://microg.org)
-anstelle von proprietärem Google-Code auf dem Telefon.
+anstelle von proprietärem Google-Code auf dem Telefon nutzen.
 
 
 ### Sind Push-Benachrichtigungen auf iOS-Geräten aktiviert? Gibt es Alternativen?
@@ -362,8 +362,8 @@ keine Daten an Apple weitergibt, die Apple nicht bereits hat.
 
 ### Sind Push-Benachrichtigungen auf Android-Geräten aktiviert/erforderlich? {#android-push}
 
-If a "Push Service" is available, Delta Chat enables Push Notifications
-to achieve instant message delivery for all chatmail users.
+Wenn ein "Push-Dienst" verfügbar ist, aktiviert Delta Chat Push-Benachrichtigungen
+um eine sofortige Zustellung von Nachrichten für alle [Chatmail](https://delta.chat/chatmail)-Profile zu erreichen.
 
 In den Delta-Chat-Einstellungen „Benachrichtigungen“ für „Sofortige Benachrichtigungen“
 kannst du die folgenden Einstellungen ändern, die alle Chat-Profile betreffen:
